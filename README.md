@@ -1,12 +1,19 @@
 # One Nation, One Athlete
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://one-nation-one-athelete.vercel.app/)
+
 A unified athletic development, talent discovery, and sports performance platform featuring a **React 19 / Vite web client**, an **Express 5 REST API** with dual MongoDB Atlas / local storage, and a **native Kotlin Android mobile application**.
+
+## Live Demo
+
+**Deployed Application:** [one-nation-one-athelete.vercel.app](https://one-nation-one-athelete.vercel.app/)
 
 ![System Architecture](sysarch.png)
 
 ---
 
 ## Repository Structure
+
 
 ```text
 .
